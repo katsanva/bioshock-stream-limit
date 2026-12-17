@@ -1,6 +1,9 @@
 cmake_minimum_required(VERSION 3.20)
 
 set(BSL_VERSION "0.1.0" CACHE STRING "Plugin version, MAJOR.MINOR.PATCH")
+if(NOT BSL_VERSION MATCHES "^[0-9]+\\.[0-9]+\\.[0-9]+$")
+    message(FATAL_ERROR "BSL_VERSION must be MAJOR.MINOR.PATCH, got '${BSL_VERSION}'")
+endif()
 project(BioshockStreamLimit VERSION ${BSL_VERSION} LANGUAGES CXX)
 
 set(CMAKE_CXX_STANDARD 17)
