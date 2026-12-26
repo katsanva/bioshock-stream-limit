@@ -35,6 +35,7 @@ jobs:
           Copy-Item build/Release/BioshockStreamLimit.asi $plugins
           Copy-Item dist/README.txt "$plugins/BioshockStreamLimit-README.txt"
           Copy-Item LICENSE "$plugins/BioshockStreamLimit-LICENSE.txt"
+          Copy-Item -Recurse dist/fomod stage
           Compress-Archive -Path stage/* -DestinationPath "BioshockStreamLimit-${{ steps.version.outputs.version }}.zip"
       - uses: actions/upload-artifact@v4
         with:

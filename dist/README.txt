@@ -20,6 +20,7 @@ Install
 -------
 1. Put winmm.dll (the ASI loader) into <game>\Build\Final\.
 2. Unpack this archive into <game>\. The plugin lands in <game>\Build\Final\plugins\.
+   The fomod folder is only for mod managers and can be deleted.
 3. Start the game. <game>\Build\Final\plugins\BioshockStreamLimit.log says what the plugin did.
 
 Remove

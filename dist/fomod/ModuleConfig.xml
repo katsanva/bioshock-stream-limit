@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Tells mod managers where the files go: paths are relative to the game folder. No steps, so nothing to choose. -->
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://qconsulting.ca/fo3/ModConfig5.0.xsd">
+  <moduleName>BioshockStreamLimit</moduleName>
+  <requiredInstallFiles>
+    <folder source="Build" destination="Build" priority="0" />
+  </requiredInstallFiles>
+</config>
