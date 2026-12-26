@@ -1,6 +1,5 @@
-// Loaded by Ultimate ASI Loader as an early plugin (plugin.rc), so DllMain runs before the game's entry point and
-// long before the engine allocates its streaming buffer. Only memory patching and file writes happen here: this runs
-// under the loader lock.
+// The plugin loader has to load this before the engine allocates its streaming buffer; otherwise apply() leaves the game
+// alone and the log says so. Only memory patching and file writes happen here: this runs under the loader lock.
 #include "patch.h"
 
 #include <windows.h>

@@ -21,9 +21,9 @@ executable and checked in the running game. The plugin changes nothing when:
 
 `BioshockStreamLimit.log`, next to the plugin, records which of these happened.
 
-The plugin loads through [Ultimate ASI Loader](https://github.com/ThirteenAG/Ultimate-ASI-Loader) as an early
-plugin (`UAL_EARLY`), so it runs before the game's entry point. The loader should be installed as `winmm.dll`:
-`xinput1_3.dll` belongs to the VR mod and `dinput8.dll` to BioShock Remastered Fixes. Player instructions are in
+The plugin installs into `Build/Final/BioPlugins`, the folder of BioShock: Legacy Edition Plugin Loader. It also loads
+through [Ultimate ASI Loader](https://github.com/ThirteenAG/Ultimate-ASI-Loader) from `Build/Final/plugins`, as an early
+plugin (`UAL_EARLY`). Either loader has to load it before the engine allocates its buffer. Player instructions are in
 [dist/README.txt](dist/README.txt).
 
 ## Build

@@ -30,7 +30,7 @@ jobs:
       - name: Package
         shell: pwsh
         run: |
-          $plugins = 'stage/Build/Final/plugins'
+          $plugins = 'stage/Build/Final/BioPlugins'
           New-Item -ItemType Directory -Force $plugins | Out-Null
           Copy-Item build/Release/BioshockStreamLimit.asi $plugins
           Copy-Item dist/README.txt "$plugins/BioshockStreamLimit-README.txt"
